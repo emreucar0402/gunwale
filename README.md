@@ -59,7 +59,7 @@ Gunwale is an open-source desktop browser written in Rust (`tao` + `wry`, editio
 | **Near-zero idle CPU & GPU** | Event-driven Rust loop (`ControlFlow::Wait`), zero idle polling timers, compositor-only transitions (`transform`/`opacity`), zero `backdrop-filter` blur (`0.04%` Rust CPU, `0%` GPU idle). |
 | **Privacy without bloat** | Ad & Tracker Blocker, Resist Fingerprinting, granular API blocks, HTTPS-Only mode, tracking-parameter stripping, and ephemeral Private Browsing — injecting 0 bytes of JS for disabled protections. |
 | **No runtime baggage** | Plain HTML/CSS/JS embedded at compile time; lazy-loaded SQLite, vault, adblock, and updater modules. |
-| **Calm customization** | Frameless custom titlebar, 18 themes + Custom Theme Studio, 20 styles of the icon, editable keyboard shortcuts, Vertical Sidebar, modular hide/restore toolbar icons, live New Tab preview, per-site CSS/JS, and `en` / `pt-BR` / `fr` / `ru`. |
+| **Calm customization** | Frameless custom titlebar, 18 themes + Custom Theme Studio, 20 styles of the icon, editable keyboard shortcuts, Vertical Sidebar, modular hide/restore toolbar icons, live New Tab preview, per-site CSS/JS, and `en` / `pt-BR` / `fr` / `ru` / `tr`. |
 
 ## Installation
 
@@ -543,7 +543,7 @@ src/
   favicons.rs, downloads.rs, zoom.rs, page_scripts.rs, wallpaper.rs, pictures.rs
   platform/            Windows (WebView2/DWM), Linux (WebKitGTK), macOS (WKWebView)
 ui/
-  locales/             en, pt-BR, fr & ru (2,060 keys, exact parity tested)
+  locales/             en, pt-BR, fr, ru & tr (2,060 keys, exact parity tested)
   shared/              tokens.css, motion.css, common.js, newtab.js
   chrome/              Frameless top bar, vertical sidebar, Tab Groups, Split View, clean NTP
   overlay/             Shared overlay: popovers, 368px Downloads popover, native context menus, login popups

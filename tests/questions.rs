@@ -65,7 +65,7 @@ fn run(scenario: &str) {
 
 #[test]
 fn every_question_about_a_right_names_the_site_and_how_long_the_answer_counts() {
-    for language in ["en", "pt-BR", "fr", "ru"] {
+    for language in ["en", "pt-BR", "fr", "ru", "tr"] {
         run_in(
             language,
             r#"RIGHTS.concat(OTHERS).forEach(function (question) {
@@ -175,7 +175,7 @@ fn a_message_takes_what_was_written() {
 /// The box of an extension: who it is, where it comes from, what it gets, and "no" under the keyboard.
 #[test]
 fn an_extension_asks_in_the_same_box() {
-    for language in ["en", "pt-BR", "fr", "ru"] {
+    for language in ["en", "pt-BR", "fr", "ru", "tr"] {
         run_in(
             language,
             r#"var more = { kind: "extension", site: "Bitwarden", source: "edge", icon: "", may: [{ text: "privacy", names: [], more: 0 },
@@ -212,7 +212,7 @@ fn an_extension_asks_in_the_same_box() {
 /// Which ones are in the toolbar can be seen without reading, and a click changes only its own pin.
 #[test]
 fn a_pin_says_how_it_stands_and_changes_in_its_place() {
-    for language in ["en", "pt-BR", "fr", "ru"] {
+    for language in ["en", "pt-BR", "fr", "ru", "tr"] {
         run_in(
             language,
             r#"function list(on) {

@@ -13,7 +13,7 @@ const HELPERS: &str = r#"
 "#;
 
 fn run(scenario: &str) {
-    for language in ["en", "pt-BR", "fr", "ru"] {
+    for language in ["en", "pt-BR", "fr", "ru", "tr"] {
         let texts = std::fs::read_to_string(format!("ui/locales/{language}.json")).expect("the texts");
         let start = format!(
             "var FIELDS = {{}}, MB_I18N = {texts}, MB_META = {{ language: '{language}', platform: 'linux', scheme: 'x', hosts: [] }};"
